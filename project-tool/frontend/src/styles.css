@@ -1,0 +1,10 @@
+body { font-family: Inter, system-ui, Arial; margin:0; background:#f5f7fb; color:#111; }
+.app { max-width:1100px; margin:24px auto; padding:16px; }
+.header { display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; }
+.card { background:#fff; border:1px solid #e6e9ee; border-radius:8px; padding:12px; }
+.column { width:300px; margin-right:12px; display:inline-block; vertical-align:top; }
+.board { display:flex; gap:12px; overflow-x:auto; padding:8px 0; }
+.task { background:#fff; border:1px solid #e6e9ee; padding:8px; margin-bottom:8px; border-radius:6px; cursor:pointer; }
+.btn { background:#2d6cdf; color:white; padding:8px 12px; border-radius:6px; border:none; cursor:pointer; }
+.input { width:100%; padding:8px; border:1px solid #ddd; border-radius:6px; }
+.small { font-size:12px; color:#666; }
